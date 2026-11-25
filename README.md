@@ -13,16 +13,16 @@ runtime, which also sidesteps the upstream AppImage FUSE issue
 
 ```console
 # try it
-nix run github:OWNER/learnharness-flake
+nix run github:P1roks/learnharness-flake
 
 # or as a flake input
-nix profile install github:OWNER/learnharness-flake
+nix profile install github:P1roks/learnharness-flake
 ```
 
 As an input in your system flake:
 
 ```nix
-inputs.learnharness-flake.url = "github:OWNER/learnharness-flake";
+inputs.learnharness-flake.url = "github:P1roks/learnharness-flake";
 
 # then:
 environment.systemPackages = [
