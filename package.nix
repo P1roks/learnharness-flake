@@ -7,11 +7,11 @@ let
   # Upstream publishes x86_64 AppImages only; bump both fields together
   # (.github/workflows/update.yml does this automatically once hosted).
   pname = "learnharness";
-  version = "0.8.0";
+  version = "0.9.0";
 
   src = fetchurl {
     url = "https://github.com/amosblomqvist/learnharness/releases/download/v${version}/LearnHarness-${version}-x86_64.AppImage";
-    hash = "sha256-r3ibkQGXV3fXKaoE120msGuNsU86vNiuoVhVfGFPoLo=";
+    hash = "sha256-SC0cvw9Cv2KjB036KQWbSB6lyjZVwrAwwHtWJ87FUAM=";
   };
 
   appimageContents = appimageTools.extract {
